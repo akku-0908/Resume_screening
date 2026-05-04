@@ -1,0 +1,9 @@
+pandas
+numpy
+nlp
+streamlit
+scikit-learn
+PyPDF2
+python-docx
+sentence-transformers
+torch
